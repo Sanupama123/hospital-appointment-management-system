@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+input, select, textarea, button {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Dashboard Background */
+.bg-dashboard {
+  background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.85)),
+    url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1600&q=80') center/cover fixed;
+  min-height: 100vh;
+}
+
+/* Doctors Background */
+.bg-doctors {
+  background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.88)),
+    url('https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1600&q=80') center/cover fixed;
+  min-height: 100vh;
+}
+
+/* Patients Background */
+.bg-patients {
+  background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.88)),
+    url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&q=80') center/cover fixed;
+  min-height: 100vh;
+}
+
+/* Appointments Background */
+.bg-appointments {
+  background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.88)),
+    url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1600&q=80') center/cover fixed;
+  min-height: 100vh;
+}
+.bg-rooms {
+  background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
+    url('https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1600&q=80') center/cover fixed;
+  min-height: 100vh;
+}
+.bg-food {
+  background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
+    url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1600&q=80') center/cover fixed;
+  min-height: 100vh;
+}
+
+.bg-pharmacy {
+  background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
+    url('https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=1600&q=80') center/cover fixed;
+  min-height: 100vh;
+}
+
+.bg-reviews {
+  background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
+    url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&q=80') center/cover fixed;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
