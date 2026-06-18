@@ -1,16 +1,52 @@
-# React + Vite
+# 🏥 Hospital Appointment Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack web application for managing hospital appointments, built as an individual portfolio project.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-Vite-blue)
+![Node](https://img.shields.io/badge/Node.js-Express-green)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-brightgreen)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔐 JWT Authentication & Login
+- 👨‍⚕️ Doctor Management
+- 👤 Patient Management
+- 📅 Appointment Booking & Status Updates
+- 🛏️ Room Booking
+- 🍽️ Food Orders
+- 💊 Pharmacy Management
+- 🧾 Patient Bill Generation
+- ⭐ Patient Reviews
+- 📊 Real-time Dashboard
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+| Frontend | Backend | Database |
+|----------|---------|----------|
+| React.js (Vite) | Node.js | MongoDB Atlas |
+| React Router | Express.js | Mongoose |
+| CSS3 | JWT Auth | Bcrypt |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ Setup
+
+### Backend
+```bash
+cd server
+npm install
+node index.js
+```
+
+### Frontend
+```bash
+cd client
+npm install
+npm run dev
+```
+
+## 👩‍💻 Developer
+
+**Methsani Sanupama**  
+2nd Year Undergraduate — Uva Wellassa University  
+Computer Science & Technology
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sanupama123-black)](https://github.com/Sanupama123)
